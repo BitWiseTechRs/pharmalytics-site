@@ -1,0 +1,35 @@
+@import 'site.css';
+.skip-link{position:absolute;top:-100px}
+.skip-link:focus{top:0}
+.shell{width:min(88%,1280px);margin:auto}
+.booking-navigation,.booking-page-footer .shell,.booking-meeting>div{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.booking-navigation{padding:20px 0}
+.booking-navigation a{display:flex;gap:8px}
+.booking-page{background:#eff8fb}
+.booking-layout{display:grid;grid-template-columns:36% 60%;gap:4%;padding:56px 0}
+.booking-intro{padding:32px 0}
+.booking-intro h1{font-size:clamp(38px,4vw,62px)}
+.booking-intro h1 br{display:none}
+.booking-intro h1 br:after{content:' '}
+.booking-meeting>div{justify-content:flex-start;margin:20px 0}
+.booking-meeting strong,.booking-meeting small{display:block;font-size:15px;letter-spacing:0}
+.booking-detail-icon{font-size:26px;color:var(--teal)}
+.booking-agenda-title,.eyebrow,.scheduler-footer a{font-weight:750;color:#007e80}
+.booking-agenda{padding-left:20px}
+.booking-scheduler{background:white;border-radius:20px;overflow:hidden;box-shadow:0 10px 40px #14364810}
+.scheduler-heading,.scheduler-footer{padding:24px}
+.scheduler-heading h2{font-size:28px;margin:0 0 8px;text-align:left}
+.scheduler-availability{display:none}
+.booking-frame{width:100%;height:660px;border:0;background:#f7fafa}
+.booking-page-footer{padding:28px 0;border-top:1px solid var(--line);font-size:14px}
+@media(max-width:880px){.booking-layout{display:block;padding:10px 0}.booking-page-footer .shell,.booking-navigation{flex-wrap:wrap;font-size:13px}}
+
+.jump{display:none}
+@media(max-width:880px){
+ .jump{display:inline-flex;align-items:center;color:#006c6b;font-weight:800;min-height:44px}
+ .booking-intro{padding:10px 0}
+ .booking-meeting>div{margin:10px 0}
+ .scheduler-heading,.scheduler-footer{padding:18px}
+ .booking-agenda{margin-bottom:18px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

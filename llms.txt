@@ -1,0 +1,34 @@
+# Pharmalytics
+
+> Global pharmaceutical intelligence platform developed by Bitwise Tech for business development, licensing, regulatory and procurement research.
+
+- [Platform](https://pharmalytics.global/): Compare medicine records, investigate authorisation holders and review procurement notices.
+- [Research and guides](https://pharmalytics.global/research/): Worked examples and methods.
+
+## Research · 25 December 2026
+
+- [Ibandronic acid research](https://pharmalytics.global/research/ibandronic-acid/): Reproduce an ibandronic acid registration analysis from a public CSV and compare substance-level results with two specific presentations.
+- [Serbia and Bulgaria](https://pharmalytics.global/research/serbia-bulgaria/): Compare two presentations using the Serbian and Bulgarian rows of the published Pharmalytics sample, with a reproducible source check.
+
+## Markets and licensing
+
+- [Pharmaceutical intelligence](https://pharmalytics.global/pharmaceutical-intelligence/): Compare medicine registrations, holders and procurement records to decide which markets deserve a closer look.
+- [Registration gap analysis](https://pharmalytics.global/registration-gap-analysis/): Use Gap Explorer to compare eligible registers and distinguish missing records from potential gaps that merit local investigation.
+- [Business development and licensing](https://pharmalytics.global/pharmaceutical-business-development/): Build a pharmaceutical licensing shortlist from comparable medicine records, authorisation holders and documented follow-up questions.
+- [Public pharmaceutical tenders](https://pharmalytics.global/pharmaceutical-tenders/): Search medicine procurement records by substance, buyer or lot and check for duplicate notices before estimating the opportunity.
+- [Medicine pricing intelligence](https://pharmalytics.global/medicine-pricing-intelligence/): Check the strength, form, pack size, price basis, currency and publication date before comparing medicine prices across markets.
+
+## AI and data sources
+
+- [AI for pharmaceutical research](https://pharmalytics.global/pharmaceutical-ai/): Use ChatGPT or Claude with authorised Pharmalytics access to investigate medicine registrations, compare markets and check source limitations.
+- [MCP integration](https://pharmalytics.global/mcp-integration/): Connect an authorised Pharmalytics account through the Model Context Protocol and verify the scope of read-only access.
+- [Data coverage](https://pharmalytics.global/data-coverage/): Explore the 25 December 2026 coverage snapshot across medicine registers, pricing sources and procurement records.
+- [Data methodology](https://pharmalytics.global/methodology/): Understand record counts, source dates, harmonisation and the limits of comparisons between medicine registers.
+
+## Interpretation and access
+
+Public examples are dated snapshots. A missing match does not establish product absence. Registration records do not measure sales, demand or market share. Connected AI research requires an authorised account.
+
+- [Ibandronic acid CSV](https://pharmalytics.global/ibandronic-acid.csv): 106 market records, 25 December 2026.
+- [Book a demo](https://pharmalytics.global/booking.html)
+- [Bitwise Tech](https://bitwisetech.rs/en/cphi/)

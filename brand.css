@@ -1,0 +1,4 @@
+.brand{display:inline-flex;align-items:center;gap:.4em;font-size:clamp(14px,1.25vw,18px);flex-shrink:0}
+.brand i,.brand b{display:block;background:url(logo.webp) no-repeat}
+.brand i{width:2.42em;height:2.7em;background-size:7.44em;background-position:-2.51em -1.88em}
+.brand b{width:9.85em;height:1.09em;background-size:15.3em;background-position:-2.73em -10.14em}

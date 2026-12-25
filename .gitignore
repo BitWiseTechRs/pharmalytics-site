@@ -1,0 +1,8 @@
+/pharmalytics-context/
+/private-context*/
+/AGENTS.md
+/MASTER_PROMPT.md
+/docs/
+*.zip
+.env*
+*.md

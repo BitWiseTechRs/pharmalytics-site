@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Data methodology | Pharmalytics</title>
+  <meta name="description" content="Understand record counts, source dates, harmonisation and the limits of comparisons between medicine registers.">
+  <link rel="canonical" href="https://pharmalytics.global/methodology/">
+  <link rel="icon" href="/favicon.png">
+  <link rel="stylesheet" href="/research.css">
+  <meta property="og:title" content="How to interpret pharmaceutical register data">
+  <meta property="og:description" content="Understand record counts, source dates, harmonisation and the limits of comparisons between medicine registers.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://pharmalytics.global/methodology/">
+  <meta property="og:image" content="https://pharmalytics.global/global-poster.jpg">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://pharmalytics.global/#bitwise",
+      "name": "Bitwise Tech",
+      "url": "https://bitwisetech.rs/en/cphi/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pharmalytics.global/#website",
+      "name": "Pharmalytics",
+      "url": "https://pharmalytics.global/",
+      "publisher": {
+        "@id": "https://pharmalytics.global/#bitwise"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://pharmalytics.global/methodology/#page",
+      "name": "How to interpret pharmaceutical register data",
+      "url": "https://pharmalytics.global/methodology/",
+      "description": "Understand record counts, source dates, harmonisation and the limits of comparisons between medicine registers.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://pharmalytics.global/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://pharmalytics.global/methodology/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pharmalytics.global/methodology/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://pharmalytics.global/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Research and guides",
+          "item": "https://pharmalytics.global/research/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Data methodology",
+          "item": "https://pharmalytics.global/methodology/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+<header>
+  <div class="wrap top">
+    <a class="brand" href="/" aria-label="Pharmalytics home"><i></i><b></b></a>
+    <a href="/#platform">Platform</a><a href="/research/">Research &amp; guides</a>
+    <a class="button dark" href="/booking.html">Book a demo →</a>
+  </div>
+</header>
+<main id="main">
+  <div class="mast">
+    <div class="wrap">
+      <nav aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/research/">Research and guides</a> <span aria-hidden="true">/</span> <span aria-current="page">Data methodology</span></nav>
+      <div class="label">Research guide</div>
+      <h1>How to interpret pharmaceutical register data</h1>
+      <p>A reproducible comparison states its sources, date, inclusion criteria and counting unit. Keep the original record alongside any harmonised fields used for matching.</p>
+    </div>
+  </div>
+  <div class="wrap article">
+    <article>
+      <section>
+        <h2>Which unit are you counting?</h2>
+        <table><thead><tr><th scope="col">Unit</th><th scope="col">Interpretation</th></tr></thead>
+          <tbody><tr><th scope="row">Active substance</th><td>One ingredient can occur in many products.</td></tr>
+          <tr><th scope="row">Registered medicine</th><td>Counted once per country in the platform coverage summary.</td></tr>
+          <tr><th scope="row">Pack</th><td>A medicine may have multiple presentations and pack sizes.</td></tr>
+          <tr><th scope="row">Register row</th><td>A source may have several rows for one registration number.</td></tr></tbody></table>
+      </section>
+      <section>
+        <h2>How to compare records</h2>
+        <p>Start with the INN and check local spellings, combinations, salts, strength and dosage form. Use the Anatomical Therapeutic Chemical (ATC) classification to define a therapy group. Preserve the local identifier and verify the source record before merging apparent duplicates.</p>
+      </section>
+      <section>
+        <h2>What counts as a missing match?</h2>
+        <p>Limit the denominator to comparable registers. Record any exclusions, including incomplete coverage or different source scopes. A missing match only describes that search. Check central authorisations, withdrawals and source dates before making a regulatory assessment.</p>
+      </section>
+      <section>
+        <h2>What should travel with an export?</h2>
+        <p>Include the query, source, snapshot date, units and any limitations. Distinguish the date of the Pharmalytics extract from the date of each authority’s publication. Registration counts cannot establish demand, sales or market share.</p>
+      </section>
+    </article>
+    <aside>
+      <h2>Related reading</h2>
+      <a href="/data-coverage/">Data coverage <span aria-hidden="true">→</span></a>
+      <a href="/research/ibandronic-acid/">Ibandronic acid research <span aria-hidden="true">→</span></a>
+      <a href="/registration-gap-analysis/">Registration gap analysis <span aria-hidden="true">→</span></a>
+      <a href="/research/">All research and guides →</a>
+    </aside>
+  </div>
+  <div class="closing"><div class="wrap"><h2>Bring your molecule or market.</h2><a class="button" href="/booking.html">Book a tailored demo →</a></div></div>
+</main>
+<footer class="wrap"><a href="/">Pharmalytics</a><a href="/methodology/">Methodology</a><a href="/data-coverage/">Data coverage</a><a href="/#company">Bitwise Tech</a><a href="https://dev.pharmalytics.app/">Sign in ↗</a></footer>
+</body>
+</html>
